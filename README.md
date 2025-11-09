@@ -1,0 +1,2 @@
+# Globalcrypto
+Investment
